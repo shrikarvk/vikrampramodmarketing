@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrikarvk.github.io/vikrampramodmarketing/sitemap.xml
